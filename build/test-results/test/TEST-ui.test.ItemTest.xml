@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ui.test.ItemTest" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-03-02T07:25:32" hostname="WIN-SLMS1CJGM6J" time="5.492">
+  <properties/>
+  <testcase name="testOpenItem()" classname="ui.test.ItemTest" time="5.492">
+    <failure message="java.lang.RuntimeException: e" type="java.lang.RuntimeException">java.lang.RuntimeException: e
+	at ui.test.ItemTest.testOpenItem(ItemTest.java:27)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[мар. 02, 2026 12:25:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 131
+мар. 02, 2026 12:25:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 131.0.6778.205. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+</testsuite>
